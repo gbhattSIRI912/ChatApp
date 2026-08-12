@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A2EB4839302CA7B100B196FA /* ChatKit in Frameworks */ = {isa = PBXBuildFile; productRef = A2EB4838302CA7B100B196FA /* ChatKit */; };
+		A2EB483C302CA9E100B196FA /* ChatKit in Frameworks */ = {isa = PBXBuildFile; productRef = A2EB483B302CA9E100B196FA /* ChatKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A2ED6BF9302C7F9D00BFFE71 /* ChattApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChattApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A2EB4839302CA7B100B196FA /* ChatKit in Frameworks */,
+				A2EB483C302CA9E100B196FA /* ChatKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = ChattApp;
 			packageProductDependencies = (
+				A2EB4838302CA7B100B196FA /* ChatKit */,
+				A2EB483B302CA9E100B196FA /* ChatKit */,
 			);
 			productName = ChattApp;
 			productReference = A2ED6BF9302C7F9D00BFFE71 /* ChattApp.app */;
@@ -94,6 +103,9 @@
 			);
 			mainGroup = A2ED6BF0302C7F9D00BFFE71;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A2EB483A302CA9E100B196FA /* XCLocalSwiftPackageReference "../ChatKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A2ED6BFA302C7F9D00BFFE71 /* Products */;
 			projectDirPath = "";
@@ -328,6 +340,24 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A2EB483A302CA9E100B196FA /* XCLocalSwiftPackageReference "../ChatKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../ChatKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A2EB4838302CA7B100B196FA /* ChatKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ChatKit;
+		};
+		A2EB483B302CA9E100B196FA /* ChatKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ChatKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A2ED6BF1302C7F9D00BFFE71 /* Project object */;
 }
